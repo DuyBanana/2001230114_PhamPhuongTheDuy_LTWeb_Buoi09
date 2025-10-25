@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|e:\\luudulieusv\\ltweb\\ltweb08\\ltweb08\\bookstore\\bookstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\bookstore\\views\\home\\themmoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\home\\themmoi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\bookstore\\models\\model1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\models\\model1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\bookstore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\bookstore\\models\\tintuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\models\\tintuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\bookstore\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\bookstore\\models\\theloaitin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\models\\theloaitin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\bookstore\\models\\sysdiagram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\models\\sysdiagram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\bookstore\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\bookstore\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\bookstore\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9943883-AA92-49D4-898F-4078F2FE9C3C}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Web.config",
+              "RelativeDocumentMoniker": "BookStore\\Web.config",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Web.config",
+              "RelativeToolTip": "BookStore\\Web.config",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAEYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-18T02:20:17.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Theloaitin.cs",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Models\\Theloaitin.cs",
+              "RelativeDocumentMoniker": "BookStore\\Models\\Theloaitin.cs",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Models\\Theloaitin.cs",
+              "RelativeToolTip": "BookStore\\Models\\Theloaitin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T02:20:06.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tintuc.cs",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Models\\Tintuc.cs",
+              "RelativeDocumentMoniker": "BookStore\\Models\\Tintuc.cs",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Models\\Tintuc.cs",
+              "RelativeToolTip": "BookStore\\Models\\Tintuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T02:20:04.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "sysdiagram.cs",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Models\\sysdiagram.cs",
+              "RelativeDocumentMoniker": "BookStore\\Models\\sysdiagram.cs",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Models\\sysdiagram.cs",
+              "RelativeToolTip": "BookStore\\Models\\sysdiagram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T02:20:02.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Views\\Home\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Home\\Delete.cshtml",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Views\\Home\\Delete.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Home\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T01:56:34.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Home\\Details.cshtml",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T01:48:11.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T01:37:03.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model1.cs",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Models\\Model1.cs",
+              "RelativeDocumentMoniker": "BookStore\\Models\\Model1.cs",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Models\\Model1.cs",
+              "RelativeToolTip": "BookStore\\Models\\Model1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:26:41.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BookStore\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BookStore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T01:23:54.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ThemMoi.cshtml",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Views\\Home\\ThemMoi.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Home\\ThemMoi.cshtml",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Views\\Home\\ThemMoi.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Home\\ThemMoi.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T00:59:44.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\LuuDuLieuSV\\LTWeb\\LTWeb08\\LTWeb08\\BookStore\\BookStore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "BookStore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T00:30:13.922Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+﻿@model LTWEB08_BAI3.Models.TBL_EMPLOYEE
+
+@{
+    ViewBag.Title = "ChitietNhanVien";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>ChitietNhanVien</h2>
+
+<div>
+    <h4>TBL_EMPLOYEE</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.NAMEEM)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.NAMEEM)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.GENDER)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.GENDER)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.CITY)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.CITY)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.DEPID)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.DEPID)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.ID }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>

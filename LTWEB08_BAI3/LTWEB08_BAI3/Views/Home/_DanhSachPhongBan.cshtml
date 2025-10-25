@@ -1,0 +1,15 @@
+﻿@model IEnumerable<LTWEB08_BAI3.Models.TBL_DEPARMENT>
+
+
+@foreach (var item in Model)
+{
+    <li>
+        @Html.ActionLink(
+            item.NAMED,
+            "NhanVienTheoPhongBan", // Action lọc nhân viên
+            "Home",
+            new { id = item.DEPID }, // Truyền DEPID
+            new { @class = "nav-link" }
+        )
+    </li>
+}

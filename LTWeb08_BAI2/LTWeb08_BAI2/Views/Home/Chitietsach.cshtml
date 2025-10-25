@@ -1,0 +1,86 @@
+﻿@model LTWeb08_BAI2.Models.SACH
+
+@{
+    ViewBag.Title = "ChitietSach";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>ChitietSach</h2>
+
+<div>
+    <h4>SACH</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.TENSACH)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.TENSACH)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.GIABAN)
+        </dt>
+
+        <dd>
+            @*@Html.DisplayFor(model => model.GIABAN)*@
+            @string.Format("{0:0,0},Model.GIABAN") VND
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.MOTA)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.MOTA)
+        </dd>
+
+        <dt>
+
+            <img src="@Url.Content("~/Content/Hinhsanpham/"+Model.ANHBIA)" alt="Alternate Text" width="120px" />
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.ANHBIA)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.NGAYCAPNHAT)
+        </dt>
+
+        <dd>
+            @*@Html.DisplayFor(model => model.NGAYCAPNHAT)*@
+            @string.Format("{0:dd/MM/yyyy},Model.NGAYCAPNHAT") VND
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.SOLUONGTON)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.SOLUONGTON)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.MACD)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.MACD)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.MANXB)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.MANXB)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Xóa", "Xoasach", new { id = Model.MASACH }) |
+    @Html.ActionLink("Back to List", "DMSach")
+</p>

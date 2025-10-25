@@ -1,0 +1,38 @@
+﻿@model LTWeb08_BAI2.Models.SACH
+
+@{
+    ViewBag.Title = "Delete";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Delete</h2>
+
+<form action="/Home/Delete?id=@Model.MASACH" method="POST">
+    @Html.AntiForgeryToken()
+    @Html.ValidationSummary(true)
+    <fieldset>
+        <legend>Theloaitin</legend>
+        <div class="editor-label">
+            Ma The Loai
+        </div>
+        <div class="editor-field">
+            @Html.EditorFor(model => model.MASACH)
+            @Html.ValidationMessageFor(model => model.MASACH)
+        </div>
+        <div class="editor-label">
+            Ten The Loai
+        </div>
+        <div class="editor-field">
+            @Html.EditorFor(model => model.TENSACH)
+            @Html.ValidationMessageFor(model => model.TENSACH)
+        </div>
+
+        <p>
+            <input type="submit" value="Delete" />
+        </p>
+    </fieldset>
+</form>
+
+<div>
+    @Html.ActionLink("Back to List", "Index")
+</div>
